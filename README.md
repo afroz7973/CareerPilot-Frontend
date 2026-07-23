@@ -100,36 +100,29 @@ The application follows a clean architecture with Flutter Bloc for state managem
 
 ---
 
-# Screenshots
-
 ## Screenshots
 
-### Login Screen
-![Login Screen](careerpilot_frontend/login.png)
+![Login Screen](login.png)
 
-### Register Screen
-![Register Screen](careerpilot_frontend/regsiter.png)
+![Register Screen](register.png)
 
-### Student Dashboard
-![Student Dashboard](careerpilot_frontend/student_dashboard.png)
+![Student Dashboard](student_dashboard.png)
 
-### Browse Jobs
-![Browse Jobs](careerpilot_frontend/browse_job.png)
+![Browse Jobs](browse_job.png)
 
-### AI Interview Questions
-![Interview Questions](careerpilot_frontend/Interview_question.png)
+![Recruiter Dashboard](recruiter_dashboard.png)
 
-### Recruiter Dashboard
-![Recruiter Dashboard](C:\CareerPilot AI\careerpilot_frontend\recruiter_dashboard.png)
+![Post Job](job_post.png)
 
-### Post Job
-![Post Job](careerpilot_frontend/job_post.png)
+![AI Interview Questions](Interview_question.png)
+
+![Resume Analyzer](resume_analyzer.png)
 
 ---
 
 # Demo Video
 
-Record a 3–5 minute walkthrough covering:
+(https://youtu.be/R778wLEx5Kk?si=gLu3jGKA0tBjyxQ0)
 
 ### Student
 
@@ -149,11 +142,7 @@ Record a 3–5 minute walkthrough covering:
 
 Upload the video as **Unlisted** on YouTube and place the link here.
 
-Example:
-
-```
-https://youtu.be/your-demo-link
-```
+https://youtu.be/R778wLEx5Kk?si=gLu3jGKA0tBjyxQ0
 
 ---
 
